@@ -1,61 +1,59 @@
-// Alternar tema
-function alternarTema() {
-  document.body.classList.toggle("dark-mode");
-  const botao = document.querySelector(".tema-switch i");
+const tema = document.querySelector(".tema-switch");
+const iconeTema = tema.querySelector("span");
+const chaveTema = "portfolio-tema";
 
-  // Alterna o icone entre lua e sol
-  botao.classList.toggle("fa-moon");
-  botao.classList.toggle("fa-sun");
-}
-// Menu mobile ( Menu de Hamburguer - ideia de um feedback que recebi)
-function configurarMenuMobile() {
-  const menu = document.querySelector(".menu-lista");
-
-  if (!menu) return;
-
-  const botaoMenu = document.createElement("button");
-
-  botaoMenu.classList.add("botao-menu");
-
-  botaoMenu.innerHTML = "☰";
-
-  botaoMenu.setAttribute("aria-label", "Abrir menu");
-
-  document.querySelector(".menu").prepend(botaoMenu);
-
-  botaoMenu.addEventListener("click", function () {
-    menu.classList.toggle("menu-aberto");
-
-    const menuAberto = menu.classList.contains("menu-aberto");
-
-    botaoMenu.innerHTML = menuAberto ? "✕" : "☰";
-
-    botaoMenu.setAttribute(
-      "aria-label",
-      menuAberto ? "Fechar menu" : "Abrir menu",
-    );
-  });
-
-  menu.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", function () {
-      menu.classList.remove("menu-aberto");
-
-      botaoMenu.innerHTML = "☰";
-
-      botaoMenu.setAttribute("aria-label", "Abrir menu");
-    });
-  });
+function definirTema(escuro) {
+  document.documentElement.dataset.tema = escuro ? "escuro" : "claro";
+  tema.setAttribute("aria-pressed", String(escuro));
+  iconeTema.textContent = escuro ? "☀︎" : "☾";
 }
 
-// Menu suave
-document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-  anchor.addEventListener("click", function (e) {
-    e.preventDefault();
-    document.querySelector(this.getAttribute("href")).scrollIntoView({
-      behavior: "smooth",
-    });
-  });
+let temaSalvo;
+try {
+  temaSalvo = localStorage.getItem(chaveTema);
+} catch {
+  // A troca de tema funciona mesmo sem acesso ao armazenamento local.
+}
+
+definirTema(temaSalvo !== "claro");
+tema.hidden = false;
+tema.addEventListener("click", () => {
+  const escuro = tema.getAttribute("aria-pressed") !== "true";
+  definirTema(escuro);
+
+  try {
+    localStorage.setItem(chaveTema, document.documentElement.dataset.tema);
+  } catch {
+    // A preferência vale para a página atual.
+  }
 });
 
-// Inicialização
-configurarMenuMobile();
+const menu = document.querySelector(".menu");
+const botaoMenu = menu.querySelector(".botao-menu");
+const linksMenu = menu.querySelector(".menu-lista");
+const telaPequena = window.matchMedia("(max-width: 980px)");
+
+function definirMenu(aberto) {
+  botaoMenu.setAttribute("aria-expanded", String(aberto));
+}
+
+menu.classList.add("menu-interativo");
+botaoMenu.hidden = false;
+botaoMenu.addEventListener("click", () => {
+  definirMenu(botaoMenu.getAttribute("aria-expanded") !== "true");
+});
+
+linksMenu.addEventListener("click", (evento) => {
+  if (telaPequena.matches && evento.target.closest("a")) {
+    definirMenu(false);
+  }
+});
+
+menu.addEventListener("keydown", (evento) => {
+  if (evento.key === "Escape" && botaoMenu.getAttribute("aria-expanded") === "true") {
+    definirMenu(false);
+    botaoMenu.focus();
+  }
+});
+
+telaPequena.addEventListener("change", () => definirMenu(false));

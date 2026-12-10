@@ -1,146 +1,292 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <!--Links-->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Luiz Henrique - Portfólio</title>
-    <link rel="stylesheet" href="css/style.css" />
-    <link
-      rel="stylesheet"
-      href="//use.fontawesome.com/releases/v6.7.2/css/all.css"
+    <meta
+      name="description"
+      content="Portfólio de Luiz Henrique Pereira de Carvalho, Assistente de TI na Arcontemp e estudante de Informática para Negócios na Fatec Rio Preto."
     />
-    <!--Defer carrega o JD mas espera carregar a página toda para executa-lo-->
+    <title>Luiz Henrique Pereira de Carvalho | Portfólio</title>
+    <link rel="stylesheet" href="css/style.css" />
     <script src="js/portfolio.js" defer></script>
   </head>
   <body>
-    <div class="folha">
-      <header class="cabecalho">
-        <h1>Luiz Henrique Pereira de Carvalho</h1>
-        <p>Full Stack Developer</p>
-      </header>
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
 
-      <!--Menus da página-->
-      <nav class="menu">
-        <ul class="menu-lista">
-          <li class="menu-item"><a href="#sobre">Sobre</a></li>
-          <li class="menu-item"><a href="#experiencia">Experiência</a></li>
-          <li class="menu-item"><a href="#educacao">Educação</a></li>
-          <li class="menu-item"><a href="#habilidades">Habilidades</a></li>
-          <li class="menu-item"><a href="#contato">Contato</a></li>
-        </ul>
-      </nav>
-      <!--Sobre mim-->
-      <section id="sobre" class="secao">
-        <h2 class="titulo-secao">Sobre Mim</h2>
-        <div class="cartao">
-          <p>
-            Sou formado como Técnico em Informática pela ETEC Philadelpho Gouvêa
-            Netto, atualmente, curso Informática para Negócios e estou em busca
-            de evoluir minhas habilidades como desenvolvedor Full Stack. Se
-            procura um profissional comunicativo, proativo e comprometido com a
-            evolução contínua, estou pronto para agregar valor à sua equipe!
-          </p>
-        </div>
-      </section>
-      <!--Experiência profissional-->
-      <section id="experiencia" class="secao">
-        <h2 class="titulo-secao">Experiência Profissional</h2>
-        <div class="cartao">
-          <h3>Suporte de T.I - Arcontemp</h3>
-          <p>junho/2021 - Presente</p>
-          <ul>
-            <li>Auxiliar de governança de T.I</li>
-            <li>
-              Suporte de hardware e software ao usuário presencial e
-              remotamente.
-            </li>
-            <li>Responsável pelo patrimônio de T.I</li>
-            <li>Manutenção em PCs, servidores, impressoras e nobreaks</li>
+    <header class="cabecalho">
+      <div class="limite barra">
+        <a class="marca" href="#sobre">
+          <span class="marca-sigla" aria-hidden="true">LH</span>
+          Luiz Carvalho
+        </a>
+        <nav class="menu" aria-label="Navegação principal">
+          <button
+            class="botao-menu controle"
+            type="button"
+            aria-controls="menu-principal"
+            aria-expanded="false"
+            hidden
+          >
+            Menu
+          </button>
+          <ul class="menu-lista" id="menu-principal">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#experiencia">Experiência</a></li>
+            <li><a href="#educacao">Formação</a></li>
+            <li><a href="#habilidades">Competências</a></li>
+            <li><a href="#credenciais">Credenciais</a></li>
+            <li><a href="#contato">Contato</a></li>
           </ul>
-        </div>
-      </section>
+        </nav>
+        <button
+          class="tema-switch controle"
+          type="button"
+          aria-label="Tema escuro"
+          aria-pressed="true"
+          title="Alternar tema"
+          hidden
+        >
+          <span aria-hidden="true">☀︎</span>
+        </button>
+      </div>
+    </header>
 
-      <!--Formação-->
-      <section id="educacao" class="secao">
-        <h2 class="titulo-secao">Formação</h2>
-        <div class="grid-habilidades">
-          <div class="cartao">
-            <h3>Fatec Rio Preto</h3>
-            <p>Informática para Negócios</p>
-            <p>2025 - conclusão em 06/28</p>
-          </div>
-          <div class="cartao">
-            <h3>ETEC PHILADELPHO GOUVÊA NETO</h3>
-            <p>Ensino Médio e Técnico em informática</p>
-            <p>2018 - 2020</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="habilidades" class="secao">
-        <h2 class="titulo-secao">Habilidades</h2>
-        <div class="grid-habilidades">
-          <div class="cartao">
-            <!--Hard Skills: oque você sabe fazer-->
-            <h3>Hard Skills</h3>
-            <ul>
-              <li>HTML5 & CSS3</li>
-              <li>Node.js & React.js</li>
-              <li>SQL Server & MySQL</li>
-              <li>C# & Java</li>
-              <li>Noções de UX/UI</li>
-              <li>Responsive Design & Media Queries</li>
-              <li>Versionamento com Git e GitHub</li>
-            </ul>
-          </div>
-          <!--Human ou Soft skills-->
-          <div class="cartao">
-            <h3>Human Skills</h3>
-            <ul>
-              <li>Pensamento Crítico</li>
-              <li>Resiliente</li>
-              <li>Foco</li>
-              <li>Prático</li>
-              <li>Rápido aprendizado</li>
-              <li>Adaptável</li>
-              <li>Boa comunicação</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!--Contatos & rede social-->
-      <section id="contato" class="secao">
-        <h2 class="titulo-secao">Contato</h2>
-        <div class="">
-          <div class="redes-sociais">
-            <a href="mailto:coding.carvalho@gmail.com" class="rede-social">
-              <i class="fas fa-envelope"></i>
-            </a>
-            <a href="tel:+5517988358851" class="rede-social">
-              <i class="fas fa-phone"></i>
+    <main class="limite" id="conteudo" tabindex="-1">
+      <section class="apresentacao" id="sobre" aria-labelledby="nome">
+        <div>
+          <p class="local">São José do Rio Preto, SP</p>
+          <h1 id="nome">Luiz Henrique <span>Pereira de Carvalho</span></h1>
+          <p class="cargo">Assistente de TI na Arcontemp</p>
+          <p class="resumo">
+            <strong>Eu faço funcionar.</strong>
+            Trabalho com suporte técnico e manutenção de infraestrutura. Curso
+            Informática para Negócios na Fatec Rio Preto e estudo desenvolvimento
+            full stack, com foco em back-end Java. Também estudo cibersegurança.
+          </p>
+          <div class="acoes">
+            <a class="botao botao-principal" href="#projetos">
+              Ver projetos <span aria-hidden="true">↓</span>
             </a>
             <a
+              class="botao"
               href="https://www.linkedin.com/in/luiz-henrique-pereira-de-carvalho-808387203/"
               target="_blank"
-              class="rede-social"
+              rel="noopener noreferrer"
             >
-              <i class="fab fa-linkedin"></i>
-            </a>
-            <a
-              href="https://github.com/ItsTh3Hunter"
-              target="_blank"
-              class="rede-social"
-            >
-              <i class="fab fa-github"></i>
+              LinkedIn <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
+        <div class="emblema" aria-hidden="true"><span>LH</span></div>
       </section>
-    </div>
-    <button onclick="alternarTema()" class="botao tema-switch">
-      <i class="fa-sharp fa-solid fa-moon"></i>
-    </button>
+
+      <section class="secao" id="projetos" aria-labelledby="titulo-projetos">
+        <h2 id="titulo-projetos">Projetos</h2>
+        <div class="grade">
+          <article class="cartao projeto">
+            <div class="icone-projeto icone-web" aria-hidden="true"></div>
+            <h3>Tapioca da Rosi</h3>
+            <p>
+              Cardápio digital com categorias, carrossel de fotos e link para
+              pedidos pelo WhatsApp. Projeto do primeiro semestre na Fatec Rio Preto.
+            </p>
+            <ul class="etiquetas" aria-label="Tecnologias usadas no cardápio">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <a
+              class="link-destaque"
+              href="https://github.com/ItsTh3Hunter/Tapioca_Rosi"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver código de Tapioca da Rosi no GitHub"
+            >
+              Ver código <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+          <article class="cartao projeto">
+            <div class="icone-projeto icone-tela" aria-hidden="true"></div>
+            <h3>Teleprompter</h3>
+            <p>
+              Aplicativo desktop para apresentações, com texto espelhado,
+              velocidade de rolagem ajustável, modo tela cheia e suporte a
+              controle remoto de slides.
+            </p>
+            <ul class="etiquetas" aria-label="Tecnologias usadas no teleprompter">
+              <li>C#</li>
+              <li>WPF</li>
+              <li>.NET 10</li>
+            </ul>
+            <a
+              class="link-destaque"
+              href="https://github.com/ItsTh3Hunter/Teleprompter"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Ver código de Teleprompter no GitHub"
+            >
+              Ver código <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao secao-dividida" id="experiencia" aria-labelledby="titulo-experiencia">
+        <h2 id="titulo-experiencia">Experiência</h2>
+        <article class="cartao experiencia">
+          <div>
+            <h3>Assistente de TI</h3>
+            <p>Arcontemp</p>
+            <p class="periodo">Na empresa desde <time datetime="2021-06">junho de 2021</time></p>
+          </div>
+          <ul class="lista">
+            <li>Suporte presencial e remoto a usuários em questões de hardware e software.</li>
+            <li>Formatação de computadores e manutenção de PCs, servidores, impressoras e nobreaks.</li>
+            <li>Controle do patrimônio de TI e apoio às atividades de governança de TI.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="secao" id="educacao" aria-labelledby="titulo-formacao">
+        <h2 id="titulo-formacao">Formação e estudos</h2>
+        <div class="grade grade-tres-colunas">
+          <article class="cartao">
+            <h3>Informática para Negócios</h3>
+            <p>Fatec Rio Preto</p>
+            <p class="periodo">
+              <time datetime="2025">2025</time> · Conclusão prevista para
+              <time datetime="2028-06">junho de 2028</time>
+            </p>
+          </article>
+          <article class="cartao">
+            <h3>Técnico em Informática</h3>
+            <p>Etec Philadelpho Gouvêa Netto</p>
+            <p class="periodo">
+              <time datetime="2018">2018</time>–<time datetime="2020">2020</time> · Ensino médio e técnico
+            </p>
+          </article>
+          <article class="cartao">
+            <h3>Estudos em cibersegurança</h3>
+            <p>Pratico conceitos de segurança web em desafios educacionais de hacking ético.</p>
+            <p>
+              <a
+                class="link-destaque"
+                href="https://www.hackthissite.org/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Hack This Site <span aria-hidden="true">↗</span>
+              </a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao" id="habilidades" aria-labelledby="titulo-habilidades">
+        <h2 id="titulo-habilidades">Competências</h2>
+        <div class="grade grade-tres-colunas">
+          <article class="cartao">
+            <h3>Suporte e infraestrutura</h3>
+            <ul class="etiquetas">
+              <li>Suporte ao usuário</li>
+              <li>Manutenção de equipamentos</li>
+              <li>Gestão de ativos de TI</li>
+              <li>Governança de TI</li>
+            </ul>
+          </article>
+          <article class="cartao">
+            <h3>Desenvolvimento</h3>
+            <ul class="etiquetas">
+              <li>Java</li>
+              <li>C#</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Node.js</li>
+              <li>HTML e CSS</li>
+              <li>Design responsivo</li>
+              <li>Noções de UX/UI</li>
+            </ul>
+          </article>
+          <article class="cartao">
+            <h3>Dados e ferramentas</h3>
+            <ul class="etiquetas">
+              <li>SQL Server</li>
+              <li>MySQL</li>
+              <li>Git e GitHub</li>
+              <li>Fundamentos de Google Cloud</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="secao" id="credenciais" aria-labelledby="titulo-credenciais">
+        <h2 id="titulo-credenciais">Credenciais</h2>
+        <div class="grade grade-credenciais">
+          <article class="cartao">
+            <h3>Google Cloud Computing Foundations</h3>
+            <p class="periodo">Certificado do Google · <time datetime="2024-10">Outubro de 2024</time></p>
+            <p class="subtitulo">Skill badges do Google Cloud</p>
+            <ul class="lista">
+              <li>Configuração de uma rede segura</li>
+              <li>Balanceamento de carga no Compute Engine</li>
+              <li>Preparação de dados para APIs de machine learning</li>
+              <li>Configuração de um ambiente de desenvolvimento de aplicações</li>
+            </ul>
+          </article>
+          <article class="cartao">
+            <h3>Java Day 2026</h3>
+            <p>Java Noroeste</p>
+            <p class="periodo">Certificado de participação · <time datetime="2026-09">Setembro de 2026</time></p>
+          </article>
+        </div>
+        <a
+          class="link-destaque link-credenciais"
+          href="https://www.linkedin.com/in/luiz-henrique-pereira-de-carvalho-808387203/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver perfil no LinkedIn <span aria-hidden="true">↗</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="rodape" id="contato" aria-labelledby="titulo-contato">
+      <div class="limite contato">
+        <div>
+          <h2 id="titulo-contato">Contato</h2>
+          <a class="email" href="mailto:coding.carvalho@gmail.com">coding.carvalho@gmail.com</a>
+        </div>
+        <ul class="acoes redes-sociais">
+          <li>
+            <a
+              class="botao botao-whatsapp"
+              href="https://wa.me/5517988358851"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="icone-conversa" aria-hidden="true"></span>
+              WhatsApp
+            </a>
+          </li>
+          <li>
+            <a
+              class="botao"
+              href="https://www.linkedin.com/in/luiz-henrique-pereira-de-carvalho-808387203/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a class="botao" href="https://github.com/ItsTh3Hunter" target="_blank" rel="noopener noreferrer">
+              GitHub <span aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>
